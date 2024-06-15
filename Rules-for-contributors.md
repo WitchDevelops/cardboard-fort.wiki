@@ -1,5 +1,6 @@
 # Workflow 
 * get assigned an issue
+* create a branch with the issue number
 * code it, create a pull request
 * at least 1 positive review is needed
 * when the PR is accepted, the reviewer merges it, closes the issue and deletes the branch.
