@@ -13,7 +13,7 @@ All the shadcn settings are in `components.json` file.
 * [card](https://ui.shadcn.com/docs/components/card)
 * [switch](https://ui.shadcn.com/docs/components/switch)
 
-## Why?
+### Why shadcn?
 Ease of use and high degree of customizability.
 
 # 2. Icons are from `react-icons` [library](https://react-icons.github.io/react-icons/icons/tb/).
