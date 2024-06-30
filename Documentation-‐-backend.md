@@ -42,3 +42,7 @@ Command | Operaion
 `supabase.delete()` | delete
 
 All the documentaion is [here (Supabase docs)](https://supabase.com/docs/reference/javascript/select).
+
+# 2. Database schema
+https://drawsql.app/teams/i-need-no-team/diagrams/pet-app-db/embed
+![drawSQL-image-export-2024-06-30](https://github.com/WitchDevelops/cardboard-fort/assets/112077394/d1e35424-6199-4be8-85d5-678a3b958633)
