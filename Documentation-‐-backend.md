@@ -15,7 +15,7 @@ Read their [docs](https://supabase.com/docs/guides/getting-started/quickstarts/n
 
 ## Usage
 
-#### CRUD operations syntax
+### CRUD operations syntax
 
 Command | Operation
 -- | -- 
@@ -26,6 +26,13 @@ Command | Operation
 
 All the documentaion is [here (Supabase docs)](https://supabase.com/docs/reference/javascript/select).
 
+### Functions
+
+All the functions for interacting with the database are stored in `src/data/` directory. Under `src/data/pets` there are functions responsible for handling pet data. It is envisioned that functions related to user data and authentication will be stored in `src/data/users` and `src/data/auth`, respectively.
+
 # 2. Database schema
 https://drawsql.app/teams/i-need-no-team/diagrams/pet-app-db/embed
 ![drawSQL-image-export-2024-06-30](https://github.com/WitchDevelops/cardboard-fort/assets/112077394/d1e35424-6199-4be8-85d5-678a3b958633)
+
+# 3. Utils
+`src/utils` folder contains helper functions. E.g., `src/utils/date` store functions related to operations on dates (calculating age, converting date to other format).
