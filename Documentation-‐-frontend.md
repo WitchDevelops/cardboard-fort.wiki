@@ -21,3 +21,10 @@ In particular, we're using the Tabler icons subset.
 The icons are neat and modern and the library is easy to use.
 ### Why `Tabler` subset?
 Because the very first icon we needed was the one for gender, and the Tabler subset has the nicest looking ones. Also they pair well with our chosen font.
+
+# 3. Styles
+We are using Tailwind.css, so using Tailwind classes is preferred.
+If there is anything that requires more custom styles, we are using SASS for that.
+
+## SASS for custom styles
+Go to `src/styles`, create a `_[page_name].scss` file, write your styles there, then import it into `main.scss`.
