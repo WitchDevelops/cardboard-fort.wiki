@@ -10,6 +10,16 @@ All the shadcn settings are in `components.json` file.
 ### Why shadcn?
 Ease of use and high degree of customizability.
 
+### Particularities related to ShadCn
+
+#### Dropown launching a modal
+
+https://stackoverflow.com/questions/77185827/shadcn-dialog-inside-of-dropdown-closes-automatically
+
+#### Drowdown inside a modal
+
+
+
 # 2. Icons are from `react-icons` [library](https://react-icons.github.io/react-icons/icons/tb/).
 
 React-icons documentation: https://react-icons.github.io/react-icons/
